@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Welcome Developer's 🧭</h1>
+  <h1>Welcome Developers 🧭</h1>
   <p></p>
   
 [![My GitRanks rank](https://gitranks.com/badge/user/Exoshiva/rank.svg)](https://gitranks.com/profile/Exoshiva) [![Exoshiva on GitRanks: gitranks Rookie · level 1 of 5](https://gitranks.com/badge/user/Exoshiva/tier.svg?scope=country&extra=level&scheme=night)](https://gitranks.com/profile/Exoshiva/country)
@@ -25,8 +25,8 @@
 ### 🎯 Current Focus:
 - **Fullstack Development:** C#, .NET, Python, Flutter & modern web technologies.
 - **UI/UX Design:** A deep understanding of layout, typography, and the optimal user journey.
-- **Architecture & Security:** Focus on clean software architectures, containerization (Docker), and network defense.
-- **Security & CI/CD:** Writing code that is both highly performant and secure. I focus on automated security pipelines (e.g., Bandit) and network defense.
+- **Architecture & Security:** Focus on clean software architectures, containerization (Docker)
+- **CI/CD:** Writing code that is both highly performant and secure. I focus on automated security pipelines (e.g., Bandit) and network defense.
 
 ### 🚀 My Drive:
 Alongside my retraining, I independently develop software projects that serve not just as proof of concepts, but solve real-world problems. I am looking for challenges where I can learn new things to combine clean code, IT security, and thoughtful design into high-performance products.
