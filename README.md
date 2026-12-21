@@ -1,6 +1,8 @@
 <div align="center">
-  <h1>Welcome Developers 🧭</h1>
+  <h1>Welcome Developers ❄️</h1>
+  <img src="./assets/lights-divider.svg" width="1000%" alt="" />
   <p></p>
+
   
 [![My GitRanks rank](https://gitranks.com/badge/user/Exoshiva/rank.svg)](https://gitranks.com/profile/Exoshiva) [![Exoshiva on GitRanks: gitranks Rookie · level 1 of 5](https://gitranks.com/badge/user/Exoshiva/tier.svg?scope=country&extra=level&scheme=night)](https://gitranks.com/profile/Exoshiva/country)
 
@@ -10,8 +12,9 @@
   </p>
 </div>
 
----
+
 <picture>
+<img src="./assets/stitch-snow-line.svg" width="100%" alt="" /><br />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Exoshiva/Exoshiva/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Exoshiva/Exoshiva/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Exoshiva/Exoshiva/output/pacman-contribution-graph.svg">
@@ -75,6 +78,7 @@ Alongside my retraining, I independently develop software projects that serve no
 <br><br>
 <div align="center">
   <!-- Zuverlässige GitHub Streak Stats (Tokyonight Dark Theme) -->
+  <img src="./assets/stitch-snow-line.svg" width="100%" alt="" /><br />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Exoshiva&background=161B22&stroke=000000&ring=FF8C00&fire=FF8C00&currStreakNum=FF8C00&sideNums=FF8C00&currStreakLabel=D8B4FE&sideLabels=D8B4FE&dates=D8B4FE&hide_border=true" width="100%" />
 </div>
 
