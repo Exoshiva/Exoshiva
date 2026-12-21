@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Welcome Developers ❄️</h1>
+
   <img src="./assets/lights-divider.svg" width="1000%" alt="" />
   <p></p>
 
