@@ -8,7 +8,7 @@
 
 
   <p>
-    <img src="https://octodex.github.com/images/spidertocat.png" width="180" alt="Spidertocat" />
+    <img src="assets/spidertocat.png" width="180" alt="Spidertocat" />
   </p>
 </div>
 
